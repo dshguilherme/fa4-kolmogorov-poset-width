@@ -1,0 +1,265 @@
+{
+  "program": "FA-4",
+  "wave": "wave-3",
+  "elapsed_s": 0.709,
+  "symbolic_sympy": {
+    "matched_smooth_chart_exponent": "gamma*log(2)/p",
+    "p2_gamma1_exact_slope": -0.34657359027997264,
+    "p2_gamma_half_exact_slope": -0.17328679513998632,
+    "linear_subspace_optimal_m_star": "m = (B_pay*log(2)/beta)**(1/(alpha + 1))",
+    "linear_subspace_stretched_exponent": "alpha/(alpha + 1)",
+    "linear_subspace_alpha1_exponent": "1/2",
+    "unrouted_quantized_floor_formula": "-L_D*delta_Q + c_jump**2/(8*L_D*L_E)",
+    "symbolic_opt_exponent_term": "(B_pay*log(2)/beta)**(alpha/(alpha + 1))"
+  },
+  "smooth_chart_poset_quantization": {
+    "K_charts": 4,
+    "param_dim_p": 2,
+    "router_bits": 2,
+    "theoretical_log_slope": -0.346574,
+    "fitted_log_slope": -0.344776,
+    "rows": [
+      {
+        "B_bits": 4,
+        "router_bits": 2,
+        "payload_bits_per_coord": 1,
+        "codebook_size": 16,
+        "max_codebook_2_pow_B": 16,
+        "empirical_max_err": 0.2694896,
+        "lean_upper_bound": 0.5553604,
+        "lean_lower_bound": 0.009648885
+      },
+      {
+        "B_bits": 6,
+        "router_bits": 2,
+        "payload_bits_per_coord": 2,
+        "codebook_size": 64,
+        "max_codebook_2_pow_B": 64,
+        "empirical_max_err": 0.1368435,
+        "lean_upper_bound": 0.2776802,
+        "lean_lower_bound": 0.004824443
+      },
+      {
+        "B_bits": 8,
+        "router_bits": 2,
+        "payload_bits_per_coord": 3,
+        "codebook_size": 256,
+        "max_codebook_2_pow_B": 256,
+        "empirical_max_err": 0.06897564,
+        "lean_upper_bound": 0.1388401,
+        "lean_lower_bound": 0.002412221
+      },
+      {
+        "B_bits": 10,
+        "router_bits": 2,
+        "payload_bits_per_coord": 4,
+        "codebook_size": 1024,
+        "max_codebook_2_pow_B": 1024,
+        "empirical_max_err": 0.03465431,
+        "lean_upper_bound": 0.06942005,
+        "lean_lower_bound": 0.001206111
+      },
+      {
+        "B_bits": 12,
+        "router_bits": 2,
+        "payload_bits_per_coord": 5,
+        "codebook_size": 4096,
+        "max_codebook_2_pow_B": 4096,
+        "empirical_max_err": 0.01734804,
+        "lean_upper_bound": 0.03471002,
+        "lean_lower_bound": 0.0006030553
+      },
+      {
+        "B_bits": 14,
+        "router_bits": 2,
+        "payload_bits_per_coord": 6,
+        "codebook_size": 16384,
+        "max_codebook_2_pow_B": 16384,
+        "empirical_max_err": 0.008676633,
+        "lean_upper_bound": 0.01735501,
+        "lean_lower_bound": 0.0003015277
+      },
+      {
+        "B_bits": 16,
+        "router_bits": 2,
+        "payload_bits_per_coord": 7,
+        "codebook_size": 65536,
+        "max_codebook_2_pow_B": 65536,
+        "empirical_max_err": 0.004338643,
+        "lean_upper_bound": 0.008677506,
+        "lean_lower_bound": 0.0001507638
+      },
+      {
+        "B_bits": 18,
+        "router_bits": 2,
+        "payload_bits_per_coord": 8,
+        "codebook_size": 262144,
+        "max_codebook_2_pow_B": 262144,
+        "empirical_max_err": 0.002169362,
+        "lean_upper_bound": 0.004338753,
+        "lean_lower_bound": 7.538192e-05
+      }
+    ]
+  },
+  "linear_subspace_stretched_exp": {
+    "grid_nx": 512,
+    "K_charts": 2,
+    "rho": 0.6,
+    "beta": 0.510826,
+    "alpha": 1.0,
+    "R_ball": 0.75,
+    "fitted_slope_vs_sqrt_B_pay": -0.534986,
+    "rows": [
+      {
+        "B_total": 5,
+        "B_pay": 4,
+        "sqrt_B_pay": 2.0,
+        "modes_m": 2,
+        "bits_per_mode_b": 2,
+        "empirical_max_err": 0.3349708,
+        "lean_bound": 0.535165
+      },
+      {
+        "B_total": 10,
+        "B_pay": 9,
+        "sqrt_B_pay": 3.0,
+        "modes_m": 3,
+        "bits_per_mode_b": 3,
+        "empirical_max_err": 0.2004124,
+        "lean_bound": 0.3243798
+      },
+      {
+        "B_total": 17,
+        "B_pay": 16,
+        "sqrt_B_pay": 4.0,
+        "modes_m": 4,
+        "bits_per_mode_b": 4,
+        "empirical_max_err": 0.1157174,
+        "lean_bound": 0.19095
+      },
+      {
+        "B_total": 26,
+        "B_pay": 25,
+        "sqrt_B_pay": 5.0,
+        "modes_m": 5,
+        "bits_per_mode_b": 5,
+        "empirical_max_err": 0.06652299,
+        "lean_bound": 0.1107278
+      },
+      {
+        "B_total": 37,
+        "B_pay": 36,
+        "sqrt_B_pay": 6.0,
+        "modes_m": 6,
+        "bits_per_mode_b": 6,
+        "empirical_max_err": 0.03789426,
+        "lean_bound": 0.06369696
+      },
+      {
+        "B_total": 50,
+        "B_pay": 49,
+        "sqrt_B_pay": 7.0,
+        "modes_m": 7,
+        "bits_per_mode_b": 7,
+        "empirical_max_err": 0.02287265,
+        "lean_bound": 0.03649765
+      },
+      {
+        "B_total": 65,
+        "B_pay": 64,
+        "sqrt_B_pay": 8.0,
+        "modes_m": 8,
+        "bits_per_mode_b": 8,
+        "empirical_max_err": 0.01360545,
+        "lean_bound": 0.02088353
+      },
+      {
+        "B_total": 82,
+        "B_pay": 81,
+        "sqrt_B_pay": 9.0,
+        "modes_m": 9,
+        "bits_per_mode_b": 9,
+        "empirical_max_err": 0.007891192,
+        "lean_bound": 0.0119528
+      },
+      {
+        "B_total": 101,
+        "B_pay": 100,
+        "sqrt_B_pay": 10.0,
+        "modes_m": 10,
+        "bits_per_mode_b": 10,
+        "empirical_max_err": 0.004723095,
+        "lean_bound": 0.006851085
+      }
+    ]
+  },
+  "unrouted_quantized_floor_vs_routed": {
+    "grid_nx": 2048,
+    "c_jump": 2.0,
+    "L_E": 1.0,
+    "L_D": 16.0,
+    "asymptotic_O1_floor": 0.03125,
+    "k4_stratum_jump_norm": 0.353553,
+    "k4_unrouted_asymp_floor": 0.176777,
+    "k4_unrouted_empirical_lip": 14.6411,
+    "routed_k4_fitted_log_slope": -0.693037,
+    "routed_k4_exact_log_slope": -0.693147,
+    "rows": [
+      {
+        "B_bits": 4,
+        "delta_Q": 0.03125,
+        "unrouted_quantized_err": 0.338494,
+        "lean_unrouted_floor_bound": -0.46875,
+        "unrouted_k4_stratum_err": 0.331545,
+        "routed_k4_stratum_err": 0.02823244,
+        "routed_k4_ref_2_pow_minus_B": 0.028125
+      },
+      {
+        "B_bits": 6,
+        "delta_Q": 0.0078125,
+        "unrouted_quantized_err": 0.14432,
+        "lean_unrouted_floor_bound": -0.09375,
+        "unrouted_k4_stratum_err": 0.265703,
+        "routed_k4_stratum_err": 0.007067929,
+        "routed_k4_ref_2_pow_minus_B": 0.00703125
+      },
+      {
+        "B_bits": 8,
+        "delta_Q": 0.001953125,
+        "unrouted_quantized_err": 0.078612,
+        "lean_unrouted_floor_bound": 0.0,
+        "unrouted_k4_stratum_err": 0.197183,
+        "routed_k4_stratum_err": 0.001767136,
+        "routed_k4_ref_2_pow_minus_B": 0.001757813
+      },
+      {
+        "B_bits": 10,
+        "delta_Q": 0.0004882812,
+        "unrouted_quantized_err": 0.072555,
+        "lean_unrouted_floor_bound": 0.023438,
+        "unrouted_k4_stratum_err": 0.183343,
+        "routed_k4_stratum_err": 0.0004417863,
+        "routed_k4_ref_2_pow_minus_B": 0.0004394531
+      },
+      {
+        "B_bits": 12,
+        "delta_Q": 0.0001220703,
+        "unrouted_quantized_err": 0.07216,
+        "lean_unrouted_floor_bound": 0.029297,
+        "unrouted_k4_stratum_err": 0.178186,
+        "routed_k4_stratum_err": 0.0001104466,
+        "routed_k4_ref_2_pow_minus_B": 0.0001098633
+      },
+      {
+        "B_bits": 14,
+        "delta_Q": 3.051758e-05,
+        "unrouted_quantized_err": 0.072135,
+        "lean_unrouted_floor_bound": 0.030762,
+        "unrouted_k4_stratum_err": 0.176928,
+        "routed_k4_stratum_err": 2.761165e-05,
+        "routed_k4_ref_2_pow_minus_B": 2.746582e-05
+      }
+    ]
+  },
+  "verdict": "PASS"
+}

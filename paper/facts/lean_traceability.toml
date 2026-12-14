@@ -1,0 +1,259 @@
+# Machine-generated G_LEAN traceability manifest from fa-lean/hub/export_traceability.py
+version = 1
+
+[meta]
+program = "FA-4"
+git_commit = "8f8edf05d0bc579ffbdc0cffd516828372beba1d"
+generated_at = "2026-12-14T01:55:00Z"
+modules_verified = 4
+lemmas_total = 13
+lemmas_checked = 9
+lemmas_refuted = 4
+
+[[modules]]
+package = "mathlib"
+module = "FaMathlib.FA4.KolmogorovWidth"
+lean_file = "fa-lean/mathlib/FaMathlib/FA4/KolmogorovWidth.lean"
+checked_decls = 43
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+source_sha256 = "7b5b78f3add556d5ac899f26475795a760234dadd56eda8378c85c7838a02b4b"
+bridge_structures = ["FaMathlib.FA4.ParametricSolutionManifold", "FaMathlib.FA4.GapClosingJumpWitness"]
+theorem_count = 4
+
+[[modules]]
+package = "mathlib"
+module = "FaMathlib.FA4.ChartLifting"
+lean_file = "fa-lean/mathlib/FaMathlib/FA4/ChartLifting.lean"
+checked_decls = 24
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+source_sha256 = "57c3eb8fc3095b43d8380728c9b7da6e3fea8415b7e2e8228a4f782fdbd9b993"
+bridge_structures = ["FaMathlib.FA4.PosetChartLiftedManifold"]
+theorem_count = 2
+
+[[modules]]
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+lean_file = "fa-lean/mathlib/FaMathlib/FA4/NonlinearWidth.lean"
+checked_decls = 102
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem", "FaMathlib.FA4.StableEncoderDecoderPair"]
+theorem_count = 34
+
+[[modules]]
+package = "mathlib"
+module = "FaMathlib.FA4.QuantizedPoset"
+lean_file = "fa-lean/mathlib/FaMathlib/FA4/QuantizedPoset.lean"
+checked_decls = 55
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+source_sha256 = "4c483f2d6009b8cb49409a994949e32bae877b0614ddba125c03253061e949f6"
+bridge_structures = ["FaMathlib.FA4.PosetQuantizedChartSystem"]
+theorem_count = 13
+
+[[lemmas]]
+id = "L-FA4-001"
+program = "FA-4"
+status = "checked"
+camp = "library"
+line_id = "FA4-N1"
+latex_label = "thm:l_fa4_001"
+package = "mathlib"
+module = "FaMathlib.FA4.KolmogorovWidth"
+source_sha256 = "7b5b78f3add556d5ac899f26475795a760234dadd56eda8378c85c7838a02b4b"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.ParametricSolutionManifold", "FaMathlib.FA4.GapClosingJumpWitness"]
+verified_decls = ["FaMathlib.FA4.orthogonal_residual_lower_bound"]
+statement = "Unit-norm orthogonal residual to subspace V enforces approximation error >= 1."
+evidence = "Initial S0 seed module verified via G_LEAN fa_check"
+
+[[lemmas]]
+id = "L-FA4-002"
+program = "FA-4"
+status = "checked"
+camp = "obstruction"
+line_id = "FA4-N1"
+latex_label = "thm:l_fa4_002"
+package = "mathlib"
+module = "FaMathlib.FA4.KolmogorovWidth"
+source_sha256 = "7b5b78f3add556d5ac899f26475795a760234dadd56eda8378c85c7838a02b4b"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.ParametricSolutionManifold", "FaMathlib.FA4.GapClosingJumpWitness"]
+verified_decls = ["FaMathlib.FA4.near_orthogonal_bessel_bound", "FaMathlib.FA4.near_orthogonal_subspace_pigeonhole", "FaMathlib.FA4.gap_closing_jump_nwidth_lower_bound"]
+statement = "Gap-closing jump family embeds near-orthogonal snapshots forcing algebraic d_n >= c * n^(-1/2)."
+evidence = "Proved near_orthogonal_bessel_bound, near_orthogonal_subspace_pigeonhole, and gap_closing_jump_nwidth_lower_bound in FaMathlib.FA4.KolmogorovWidth (d_n >= (cStep/(4*sqrt 2)) * n^(-1/2) for any n>=1 and dim(V)<=n)."
+
+[[lemmas]]
+id = "L-FA4-003"
+program = "FA-4"
+status = "refuted"
+camp = "constructive"
+line_id = "FA4-P1"
+latex_label = "obs:l_fa4_003"
+package = "mathlib"
+module = "FaMathlib.FA4.KolmogorovWidth"
+source_sha256 = "7b5b78f3add556d5ac899f26475795a760234dadd56eda8378c85c7838a02b4b"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.ParametricSolutionManifold", "FaMathlib.FA4.GapClosingJumpWitness"]
+verified_decls = ["FaMathlib.FA4.gap_closing_jump_nwidth_lower_bound"]
+statement = "Negation of L-FA4-002: unlifted global linear basis attains super-algebraic decay across gap closure."
+evidence = "Refuted automatically by checked paired theorem L-FA4-002 (FaMathlib.FA4.KolmogorovWidth)"
+
+[[lemmas]]
+id = "L-FA4-004"
+program = "FA-4"
+status = "checked"
+camp = "constructive"
+line_id = "FA4-P1"
+latex_label = "thm:l_fa4_004"
+package = "mathlib"
+module = "FaMathlib.FA4.ChartLifting"
+source_sha256 = "57c3eb8fc3095b43d8380728c9b7da6e3fea8415b7e2e8228a4f782fdbd9b993"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.PosetChartLiftedManifold"]
+verified_decls = ["FaMathlib.FA4.nat_div_ge_half_real", "FaMathlib.FA4.chart_lifted_exponential_decay"]
+statement = "Poset-stratified K-chart lifting with per-chart stretched-exponential decay attains C * exp(-(beta/(2K)^alpha) * n^alpha) at total budget n >= K."
+evidence = "Proved nat_div_ge_half_real and chart_lifted_exponential_decay in FaMathlib.FA4.ChartLifting."
+
+[[lemmas]]
+id = "L-FA4-005"
+program = "FA-4"
+status = "refuted"
+camp = "obstruction"
+line_id = "FA4-N2"
+latex_label = "obs:l_fa4_005"
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem"]
+verified_decls = ["FaMathlib.FA4.treeDecoder_exact_on_grid", "FaMathlib.FA4.treeDecoder_uniform_lipschitz", "FaMathlib.FA4.treeDecoder_approx_error"]
+statement = "Stable nonlinear Lipschitz-decoder width barrier: any L-Lipschitz decoder R^n -> H reconstructing the gap-closing jump family within error eps enforces polynomial blowup of L * n^(1/2) * eps (or covering-number obstruction)."
+evidence = "Refuted as stated on 1D gap-closing jump family with unconstrained encoder: FaMathlib.FA4.NonlinearWidth.treeDecoder_uniform_lipschitz and treeDecoder_approx_error construct an explicit 16-ary Assouad tree decoder D_K : (Fin 3 -> R) -> H at n=3 with uniform Lipschitz constant <= (704/3)*C_jump independent of K and exponential error <= C_jump*4^(-K) (verified in witnesses/FA4/verify_wave_2.py: emp_lip <= 123.94 < 469.33, err -> 0). Covering-number bounds constrain L*R*sqrt(n)/s_sep rather than forcing L*sqrt(n)*eps blowup."
+
+[[lemmas]]
+id = "L-FA4-006"
+program = "FA-4"
+status = "refuted"
+camp = "constructive"
+line_id = "FA4-P2"
+latex_label = "obs:l_fa4_006"
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem", "FaMathlib.FA4.StableEncoderDecoderPair"]
+verified_decls = ["FaMathlib.FA4.multi_gap_covering_blowup", "FaMathlib.FA4.stable_encoder_decoder_jump_floor"]
+statement = "Negation of L-FA4-005: a uniformly bounded-Lipschitz single global decoder R^n -> H achieves super-algebraic uniform error decay across p > n moving gaps or under bidirectional (L_E, L_D) stability."
+evidence = "Refuted across p > n moving gaps and bidirectional (L_E, L_D) stability: FaMathlib.FA4.NonlinearWidth.multi_gap_covering_blowup proves that p > n independent moving gaps (M = m^p) force L*R*sqrt(n) >= c_jump*sqrt(m)/(4*sqrt(p)) -> infinity as m -> infinity, and stable_encoder_decoder_jump_floor proves that any uniformly bounded-Lipschitz (L_E, L_D) encoder-decoder pair on a 1D 1/2-Holder jump family hits an n-independent O(1) error floor eps >= c_jump^2 / (8*L_D*L_E) (verified with certified boxcar-mollified surrogate at ratio 2.3083x above floor in witnesses/FA4/verify_wave_2.py)."
+
+[[lemmas]]
+id = "L-FA4-007"
+program = "FA-4"
+status = "checked"
+camp = "constructive"
+line_id = "FA4-P2"
+latex_label = "thm:l_fa4_007"
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem", "FaMathlib.FA4.StableEncoderDecoderPair"]
+verified_decls = ["FaMathlib.FA4.treeDecoder_exact_on_grid", "FaMathlib.FA4.treeDecoder_uniform_lipschitz", "FaMathlib.FA4.treeDecoder_approx_error"]
+statement = "Unconstrained-encoder 16-ary Assouad tree decoder in R^3 achieves depth-independent Lipschitz constant (704/3)*C_jump and exponential error C_jump*4^(-K) on 1D 1/2-Holder jump families."
+evidence = "Proved treeDecoder_exact_on_grid, treeDecoder_uniform_lipschitz (L <= (704/3)*CJump independent of depth K), and treeDecoder_approx_error (err <= CJump*4^(-K)) in FaMathlib.FA4.NonlinearWidth (102 decls, G_LEAN PASS), verified in witnesses/FA4/verify_wave_2.py (emp_lip <= 123.94 < 469.33)."
+
+[[lemmas]]
+id = "L-FA4-008"
+program = "FA-4"
+status = "checked"
+camp = "obstruction"
+line_id = "FA4-N2"
+latex_label = "thm:l_fa4_008"
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem", "FaMathlib.FA4.StableEncoderDecoderPair"]
+verified_decls = ["FaMathlib.FA4.cube_pigeonhole_in_euclidean", "FaMathlib.FA4.covering_number_decoder_barrier", "FaMathlib.FA4.covering_number_lipschitz_blowup", "FaMathlib.FA4.multi_gap_covering_blowup"]
+statement = "Cube-covering pigeonhole barrier: any L-Lipschitz decoder R^n -> H with codes in [-R, R]^n approximating M s_sep-separated snapshots within eps enforces s_sep <= 2*eps + 2*L*R*sqrt(n)/k whenever k^n < M, forcing algebraic Lipschitz blowup for n=1 and p > n multi-gap transitions."
+evidence = "Proved cube_pigeonhole_in_euclidean, covering_number_decoder_barrier, covering_number_lipschitz_blowup, and multi_gap_covering_blowup in FaMathlib.FA4.NonlinearWidth (G_LEAN PASS), verified for n=1 and p=4, n=2 in witnesses/FA4/verify_wave_2.py."
+
+[[lemmas]]
+id = "L-FA4-009"
+program = "FA-4"
+status = "checked"
+camp = "obstruction"
+line_id = "FA4-N3"
+latex_label = "thm:l_fa4_009"
+package = "mathlib"
+module = "FaMathlib.FA4.NonlinearWidth"
+source_sha256 = "352cc0d4ce47911a6f61fc9ef9b4cd202980621aa3f229fd70bf625e68ef30e3"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.LipschitzDecoderPackingProblem", "FaMathlib.FA4.StableEncoderDecoderPair"]
+verified_decls = ["FaMathlib.FA4.stable_encoder_decoder_jump_floor"]
+statement = "Cohen-DeVore-Petrova stable (L_E, L_D) encoder-decoder floor: any L_E-Lipschitz parameter encoder [0,1] -> R^n and L_D-Lipschitz global decoder R^n -> H reconstructing a 1D 1/2-Holder jump family within eps enforces c_jump^2 <= 8*L_D*L_E*eps for all n >= 1."
+evidence = "Proved stable_encoder_decoder_jump_floor in FaMathlib.FA4.NonlinearWidth (cJump^2 <= 8*LD*LE*eps for cJump <= 2*LD*LE, G_LEAN PASS), verified with certified boxcar-mollified surrogate at uniform ratio 2.3083x (empirical 0.072134 vs floor 0.03125 at L_D=16, L_E=1) in witnesses/FA4/verify_wave_2.py."
+
+[[lemmas]]
+id = "L-FA4-010"
+program = "FA-4"
+status = "checked"
+camp = "constructive"
+line_id = "FA4-P3"
+latex_label = "thm:l_fa4_010"
+package = "mathlib"
+module = "FaMathlib.FA4.QuantizedPoset"
+source_sha256 = "4c483f2d6009b8cb49409a994949e32bae877b0614ddba125c03253061e949f6"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.PosetQuantizedChartSystem"]
+verified_decls = ["FaMathlib.FA4.router_plus_payload_codebook_le", "FaMathlib.FA4.poset_quantized_codebook_card", "FaMathlib.FA4.quantized_poset_smooth_chart_exp_decay", "FaMathlib.FA4.quantized_poset_lipschitz_chart_exp_decay"]
+statement = "B-bit quantized encoder with K-chart poset routing achieves exponential error O(exp(-c*B)) on multi-parameter gap-closing manifolds using finite router bits log2(K) plus smooth chart encoders."
+evidence = "Proved router_plus_payload_codebook_le, poset_quantized_codebook_card, quantized_poset_smooth_chart_exp_decay, and quantized_poset_lipschitz_chart_exp_decay in FaMathlib.FA4.QuantizedPoset (55 decls, G_LEAN PASS): r=Nat.clog 2 K router bits plus b=(B-r)/p bits/coord across p-dimensional gamma-Holder smooth charts achieves O(exp(-(gamma*ln(2)/p)*B)) error with codebook <= 2^B, verified in witnesses/FA4/verify_wave_3.py (K=4, p=2 fitted log-slope -0.344776 vs exact -0.346574)."
+
+[[lemmas]]
+id = "L-FA4-011"
+program = "FA-4"
+status = "refuted"
+camp = "obstruction"
+line_id = "FA4-N3"
+latex_label = "obs:l_fa4_011"
+package = "mathlib"
+module = "FaMathlib.FA4.QuantizedPoset"
+source_sha256 = "4c483f2d6009b8cb49409a994949e32bae877b0614ddba125c03253061e949f6"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.PosetQuantizedChartSystem"]
+verified_decls = ["FaMathlib.FA4.le_two_pow_routerBits", "FaMathlib.FA4.router_plus_payload_codebook_le", "FaMathlib.FA4.quantizeScalar_error", "FaMathlib.FA4.quantizeVec_error", "FaMathlib.FA4.inv_two_pow_div_le"]
+statement = "Negation of L-FA4-010: finite-bit quantization breaks poset chart-lifted exponential convergence across multi-parameter gap closures."
+evidence = "Refuted automatically by checked paired theorem L-FA4-010 (FaMathlib.FA4.QuantizedPoset)"
+
+[[lemmas]]
+id = "L-FA4-012"
+program = "FA-4"
+status = "checked"
+camp = "constructive"
+line_id = "FA4-P3"
+latex_label = "thm:l_fa4_012"
+package = "mathlib"
+module = "FaMathlib.FA4.QuantizedPoset"
+source_sha256 = "4c483f2d6009b8cb49409a994949e32bae877b0614ddba125c03253061e949f6"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.PosetQuantizedChartSystem"]
+verified_decls = ["FaMathlib.FA4.quantized_linear_chart_bound", "FaMathlib.FA4.quantized_linear_chart_stretched_exp"]
+statement = "Linear-subspace poset chart quantization: coupling PosetChartLiftedManifold (L-FA4-004) with b-bit scalar quantization of m orthonormal chart coordinates (B >= ceil(log2 K) + m*b bits) achieves error <= C*exp(-beta*m^alpha) + R*sqrt(m)*2^(-b), yielding stretched-exponential bit-rate decay O(exp(-c*B^(alpha/(alpha+1)))) (O(exp(-c*sqrt(B))) at alpha=1)."
+evidence = "Proved quantized_linear_chart_bound and quantized_linear_chart_stretched_exp in FaMathlib.FA4.QuantizedPoset (55 decls, G_LEAN PASS): coupling PosetChartLiftedManifold (L-FA4-004) with b-bit scalar quantization of m orthonormal modes yields L.C*exp(-L.beta*m^L.alpha) + R*sqrt(m)/2^b and explicit non-asymptotic stretched-exponential decay O(exp(-c_eff*(B-r)^(alpha/(alpha+1)))) (O(exp(-c_eff*sqrt(B-r))) at alpha=1), verified in witnesses/FA4/verify_wave_3.py (fitted slope -0.534986 vs sqrt(B_pay) on K=2 512-cell strata)."
+
+[[lemmas]]
+id = "L-FA4-013"
+program = "FA-4"
+status = "checked"
+camp = "obstruction"
+line_id = "FA4-N3"
+latex_label = "thm:l_fa4_013"
+package = "mathlib"
+module = "FaMathlib.FA4.QuantizedPoset"
+source_sha256 = "4c483f2d6009b8cb49409a994949e32bae877b0614ddba125c03253061e949f6"
+axioms_used = ["Classical.choice", "Quot.sound", "propext"]
+bridge_structures = ["FaMathlib.FA4.PosetQuantizedChartSystem"]
+verified_decls = ["FaMathlib.FA4.quantized_codebook_pigeonhole_lower_bound", "FaMathlib.FA4.quantized_stable_unrouted_jump_floor"]
+statement = "Quantized codebook & unrouted-stability lower bounds: (1) any B-bit encoder-decoder on a p-parameter gamma-Holder separated family enforces worst-case error >= (c_sep/2^(1+gamma))*exp(-(gamma*ln(2)/p)*B), matching the poset-routed upper-bound exponent; (2) faithful delta_Q-quantization of an unrouted global (L_E, L_D)-Lipschitz pair across a 1/2-Holder jump hits the O(1) floor c_jump^2/(8*L_D*L_E) - L_D*delta_Q."
+evidence = "Proved quantized_codebook_pigeonhole_lower_bound and quantized_stable_unrouted_jump_floor in FaMathlib.FA4.QuantizedPoset (55 decls, G_LEAN PASS): (1) any B-bit encoder-decoder on a p-parameter gamma-Holder separated family enforces (cSep/2^(1+gamma))*exp(-(gamma*ln(2)/p)*B) <= eps, matching the poset-routed exponent; (2) faithful deltaQ-quantization of an unrouted global (LE,LD)-Lipschitz pair hits cJump^2/(8*LD*LE) - LD*deltaQ <= epsQ, verified in witnesses/FA4/verify_wave_3.py (stalls at 0.072135 >= 0.030762 -> 0.03125 on 1D moving-baffle jump, and stalls at 0.176928 vs 2.761e-5 poset-routed on K=4 2048-cell 4-stratum family)."

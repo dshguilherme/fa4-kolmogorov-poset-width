@@ -1,0 +1,40 @@
+# Machine-exported FA-4 benchmark metrics from sci-ledger
+version = 1
+
+[sci_ledger]
+run_key = "e9bed8d09637c00afe9faa01b6b3ca13ad67d28351f25824c296c43ca291a2cc"
+short_key = "e9bed8d09637c00a"
+git_commit = "8f8edf05d0bc579ffbdc0cffd516828372beba1d"
+is_dirty = true
+manifest_path = "sci-ledger/runs/fa-lean-benchmarks/e9bed8d09637c00a.json"
+store_dir = "sci-store/runs/e9bed8d09637c00a"
+
+[summary]
+total_wall_sec = 22.546
+peak_rss_mib = 3024.92
+pde_dofs = 4096
+pde_snapshots = 160
+global_svd_ols_log_slope = -0.5039
+global_svd_max_ols_log_slope = -0.4753
+rank8_global_svd_err = 0.1122614
+rank8_poset_chart_err = 0.0002609602
+rank8_global_svd_max_err = 0.2366879
+rank8_poset_chart_max_err = 0.001201158
+rank16_global_svd_err = 0.07703405
+rank16_poset_chart_err = 2.733905e-07
+rank24_global_svd_err = 0.0590926
+rank24_poset_chart_err = 6.000567e-10
+rank24_global_svd_max_err = 0.1140539
+rank24_poset_chart_max_err = 1.995415e-09
+assouad_tree_lip_bound = 469.3333
+assouad_tree_emp_lip_k3 = 123.9355
+assouad_tree_err_k3 = 0.03125
+multigap_p4_n2_min_L_m5 = 1.897367
+stable_floor_tight_ratio = 2.3083
+quant_smooth_fitted_slope = -0.344776
+quant_smooth_exact_slope = -0.346574
+quant_linear_sqrt_slope = -0.534986
+unrouted_quant_floor_b14 = 0.072135
+unrouted_k4_stratum_err_b14 = 0.176928
+routed_k4_stratum_err_b14 = 2.761165e-05
+routed_k4_log_slope = -0.693037

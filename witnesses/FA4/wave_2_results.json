@@ -1,0 +1,168 @@
+{
+  "program": "FA-4",
+  "wave": "wave-2",
+  "elapsed_s": 4.447,
+  "symbolic_sympy": {
+    "tree_decoder_lipschitz_factor": "704/3",
+    "tree_decoder_lipschitz_factor_float": 234.66666666666666,
+    "stable_optimal_step_h_star": "c_jump**2/(4*L_D**2*L_E**2)",
+    "stable_error_floor_eps": "c_jump**2/(8*L_D*L_E)",
+    "multigap_lr_asymptotic_lower_bound": "c_jump*m**(-1/2 + p/n)/(4*sqrt(n)*sqrt(p))"
+  },
+  "assouad_tree_decoder_bypass": {
+    "grid_nx": 8192,
+    "n_offgrid_eval": 512,
+    "latent_dim_n": 3,
+    "c_jump": 2.0,
+    "lean_lipschitz_bound": 469.3333,
+    "per_depth": [
+      {
+        "K": 1,
+        "grid_nodes": 16,
+        "max_continuous_approx_err": 0.5,
+        "lean_approx_err_bound": 0.5,
+        "exact_grid_err": 0.0,
+        "empirical_lipschitz_max": 123.9355,
+        "lean_lipschitz_bound": 469.3333
+      },
+      {
+        "K": 2,
+        "grid_nodes": 256,
+        "max_continuous_approx_err": 0.125,
+        "lean_approx_err_bound": 0.125,
+        "exact_grid_err": 0.0,
+        "empirical_lipschitz_max": 119.733,
+        "lean_lipschitz_bound": 469.3333
+      },
+      {
+        "K": 3,
+        "grid_nodes": 4096,
+        "max_continuous_approx_err": 0.03125,
+        "lean_approx_err_bound": 0.03125,
+        "exact_grid_err": 0.0,
+        "empirical_lipschitz_max": 123.9355,
+        "lean_lipschitz_bound": 469.3333
+      }
+    ]
+  },
+  "covering_number_blowup": {
+    "one_dim_n1_blowup": [
+      {
+        "k": 4,
+        "M": 5,
+        "s_sep": 1.0,
+        "target_eps": 0.25,
+        "min_L_for_R1": 1.0,
+        "product_L_times_eps": 0.25
+      },
+      {
+        "k": 8,
+        "M": 9,
+        "s_sep": 0.707107,
+        "target_eps": 0.176777,
+        "min_L_for_R1": 1.414214,
+        "product_L_times_eps": 0.25
+      },
+      {
+        "k": 16,
+        "M": 17,
+        "s_sep": 0.5,
+        "target_eps": 0.125,
+        "min_L_for_R1": 2.0,
+        "product_L_times_eps": 0.25
+      },
+      {
+        "k": 32,
+        "M": 33,
+        "s_sep": 0.353553,
+        "target_eps": 0.088388,
+        "min_L_for_R1": 2.828427,
+        "product_L_times_eps": 0.25
+      },
+      {
+        "k": 64,
+        "M": 65,
+        "s_sep": 0.241523,
+        "target_eps": 0.060381,
+        "min_L_for_R1": 3.864367,
+        "product_L_times_eps": 0.233333
+      }
+    ],
+    "multi_gap_p4_n2_blowup": [
+      {
+        "m": 2,
+        "M": 16,
+        "s_sep": 0.707107,
+        "target_eps": 0.176777,
+        "k_opt": 3,
+        "min_L_at_k_m_R1": 0.25,
+        "min_L_at_k_opt_R1": 0.375
+      },
+      {
+        "m": 3,
+        "M": 81,
+        "s_sep": 0.57735,
+        "target_eps": 0.144338,
+        "k_opt": 8,
+        "min_L_at_k_m_R1": 0.306186,
+        "min_L_at_k_opt_R1": 0.816497
+      },
+      {
+        "m": 4,
+        "M": 256,
+        "s_sep": 0.5,
+        "target_eps": 0.125,
+        "k_opt": 15,
+        "min_L_at_k_m_R1": 0.353553,
+        "min_L_at_k_opt_R1": 1.325825
+      },
+      {
+        "m": 5,
+        "M": 625,
+        "s_sep": 0.447214,
+        "target_eps": 0.111803,
+        "k_opt": 24,
+        "min_L_at_k_m_R1": 0.395285,
+        "min_L_at_k_opt_R1": 1.897367
+      }
+    ]
+  },
+  "stable_encoder_decoder_floor": {
+    "c_jump": 2.0,
+    "rows": [
+      {
+        "L_E": 1.0,
+        "L_D": 2.0,
+        "empirical_lipschitz": 1.9993,
+        "empirical_uniform_error": 0.57735,
+        "lean_floor_c2_over_8LDLE": 0.25,
+        "ratio_emp_to_floor": 2.3094
+      },
+      {
+        "L_E": 1.0,
+        "L_D": 4.0,
+        "empirical_lipschitz": 3.9971,
+        "empirical_uniform_error": 0.288675,
+        "lean_floor_c2_over_8LDLE": 0.125,
+        "ratio_emp_to_floor": 2.3094
+      },
+      {
+        "L_E": 1.0,
+        "L_D": 8.0,
+        "empirical_lipschitz": 7.9765,
+        "empirical_uniform_error": 0.144333,
+        "lean_floor_c2_over_8LDLE": 0.0625,
+        "ratio_emp_to_floor": 2.3093
+      },
+      {
+        "L_E": 1.0,
+        "L_D": 16.0,
+        "empirical_lipschitz": 15.8114,
+        "empirical_uniform_error": 0.072134,
+        "lean_floor_c2_over_8LDLE": 0.03125,
+        "ratio_emp_to_floor": 2.3083
+      }
+    ]
+  },
+  "verdict": "PASS"
+}
